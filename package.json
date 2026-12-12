@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "A reproducible progression simulator for game designers",
-  "author": "Ivan Beneda",
+  "homepage": "https://ivan-beneda.vezen.chatgpt.site/?p=economy-lab",
+  "repository": "github:Ivan-Beneda/economy-lab",
   "type": "module",
   "engines": {
     "node": ">=24"
