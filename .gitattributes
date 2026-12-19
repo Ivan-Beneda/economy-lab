@@ -5,3 +5,6 @@
 *.woff2 binary
 *.jpg binary
 *.zip binary
+
+# Browser and Python examples preserve the CSV CRLF bytes.
+docs/*.csv -text !eol whitespace=cr-at-eol

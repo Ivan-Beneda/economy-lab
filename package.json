@@ -2,7 +2,7 @@
   "name": "economy-lab",
   "version": "1.0.0",
   "private": true,
-  "description": "A reproducible progression simulator for game designers",
+  "description": "Compare upgrade policies, inspect individual runs and test balance changes with a paired simulation.",
   "homepage": "https://ivan-beneda.vezen.chatgpt.site/?p=economy-lab",
   "repository": "github:Ivan-Beneda/economy-lab",
   "type": "module",
@@ -13,10 +13,14 @@
     "start": "node scripts/serve.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test tests/*.test.mjs",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "test:browser": "node --test tests/browser.mjs"
   },
   "devDependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
     "esbuild": "0.28.2",
+    "playwright": "1.66.0",
     "typescript": "5.9.3"
   }
 }
